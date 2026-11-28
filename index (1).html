@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ровшан Азимов — репетитор по математике</title>
+<meta name="description" content="Репетитор по математике. Подготовка к ОГЭ и ЕГЭ онлайн, 9–11 классы.">
+<meta name="theme-color" content="#f3f5f1">
+<meta property="og:title" content="Ровшан Азимов — репетитор по математике">
+<meta property="og:description" content="Подготовка к ОГЭ и ЕГЭ онлайн, 9–11 классы.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%231f6f63'/%3E%3Ctext x='50' y='67' font-size='46' text-anchor='middle' fill='%23f3f5f1' font-family='Georgia,serif' font-weight='700'%3E%D0%A0%D0%90%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f3f5f1;
+  --card:#ffffff;
+  --ink:#17212b;
+  --muted:#5d6b73;
+  --line:#d6ddd8;
+  --grid:#e3e9e4;
+  --accent:#1f6f63;
+  --accent-dark:#165449;
+  --tint:#e2efeb;
+  color-scheme:light;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background-color:var(--paper);
+  background-image:
+    linear-gradient(var(--grid) 1px,transparent 1px),
+    linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:28px 28px;
+  color:var(--ink);
+  font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:17px;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);
+}
+main{max-width:620px;margin:0 auto;padding:44px 20px 36px}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+i,em{font-family:"Literata",Georgia,serif;font-style:italic}
+
+/* hero */
+.hero{margin-bottom:28px}
+.name-row{display:flex;align-items:center;gap:16px;margin-bottom:14px}
+.mono{
+  width:56px;height:56px;border-radius:50%;flex:none;
+  background:var(--accent);color:var(--paper);
+  display:grid;place-items:center;
+  font-family:"Literata",Georgia,serif;font-weight:700;font-size:22px;
+}
+h1{
+  font-family:"Literata",Georgia,"Times New Roman",serif;
+  font-weight:700;
+  font-size:clamp(34px,10vw,52px);
+  line-height:1.05;
+  letter-spacing:-.01em;
+}
+.role{
+  font-family:"Literata",Georgia,serif;
+  font-weight:500;
+  font-size:clamp(19px,5.2vw,23px);
+  color:var(--accent);
+  margin-top:6px;
+}
+.tagline{color:var(--muted);margin-bottom:16px}
+
+/* social chips */
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.chips a{
+  display:inline-block;
+  padding:7px 14px;
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:999px;
+  font-size:15px;
+  font-weight:500;
+  transition:background .15s,border-color .15s;
+}
+.chips a:hover{background:var(--tint);border-color:var(--accent)}
+
+/* problem card */
+.problem{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.problem img{display:block;width:100%;height:auto;background:#e9e9e6;border-bottom:1px solid var(--line)}
+.problem .text{padding:16px 20px 18px}
+.problem .task{font-family:"Literata",Georgia,serif;font-size:19px;line-height:1.5}
+.problem .task b{font-weight:700;color:var(--accent)}
+.problem .answer{margin-top:6px;color:var(--muted);font-size:15px}
+
+/* buttons */
+.actions{display:grid;gap:12px;margin-bottom:52px}
+.btn{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:18px 20px;
+  border-radius:12px;
+  border:1.5px solid var(--accent);
+  font-weight:600;
+  transition:background .15s,color .15s;
+}
+.btn small{font-weight:400;font-size:14px;opacity:.85}
+.btn-main{background:var(--accent);color:#fff}
+.btn-main:hover{background:var(--accent-dark)}
+.btn-alt{background:var(--card);color:var(--accent)}
+.btn-alt:hover{background:var(--tint)}
+
+h2{
+  font-family:"Literata",Georgia,serif;
+  font-weight:700;
+  font-size:26px;
+  line-height:1.2;
+  margin-bottom:14px;
+}
+h3{font-family:"Literata",Georgia,serif;font-weight:500;font-size:19px;margin:26px 0 10px}
+section{margin-bottom:52px}
+.lead{max-width:56ch;margin-bottom:16px}
+.sub{color:var(--muted);max-width:52ch}
+
+/* facts + lists */
+.facts{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:2px 18px}
+.fact{display:grid;grid-template-columns:100px 1fr;gap:16px;padding:14px 0}
+.fact+.fact{border-top:1px solid var(--line)}
+.fact dt{color:var(--accent);font-weight:600}
+
+.steps{list-style:none;counter-reset:s;border-top:1px solid var(--line)}
+.steps li{counter-increment:s;display:grid;grid-template-columns:36px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);align-items:center}
+.steps li::before{
+  content:counter(s);
+  width:32px;height:32px;border-radius:50%;
+  background:var(--tint);color:var(--accent);
+  display:grid;place-items:center;
+  font-family:"Literata",Georgia,serif;font-weight:700;
+}
+.steps b{font-weight:600}
+.steps span{color:var(--muted)}
+
+/* reviews */
+.reviews{display:grid;gap:12px}
+.review{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-left:3px solid var(--accent);
+  border-radius:12px;
+  padding:16px 20px;
+}
+.review blockquote{font-family:"Literata",Georgia,serif;font-size:17px;line-height:1.55}
+.review figcaption{margin-top:10px;font-size:14px;color:var(--muted)}
+.review figcaption b{color:var(--ink);font-weight:600}
+.more{margin-top:16px;color:var(--muted)}
+.more a{color:var(--accent);font-weight:500;border-bottom:1px solid currentColor}
+.more a:hover{color:var(--accent-dark)}
+
+/* materials */
+.links{list-style:none;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.links li+li{border-top:1px solid var(--line)}
+.links a{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:15px 18px;transition:background .15s}
+.links a:hover{background:var(--tint)}
+.links .name{font-weight:600}
+.links .handle{color:var(--muted);font-size:15px}
+.links a.soon{cursor:default;color:var(--muted)}
+.links a.soon:hover{background:transparent}
+.send{margin-top:20px}
+
+footer{color:var(--muted);font-size:14px}
+footer p+p{margin-top:6px}
+
+@media (max-width:420px){
+  .fact{grid-template-columns:1fr;gap:2px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+<main>
+
+  <header class="hero">
+    <div class="name-row">
+      <div class="mono" aria-hidden="true">РА</div>
+      <div>
+        <h1>Ровшан Азимов</h1>
+        <p class="role">Репетитор по математике</p>
+      </div>
+    </div>
+    <p class="tagline">ОГЭ и ЕГЭ онлайн, 9–11 классы, опыт больше 7 лет.</p>
+
+    <ul class="chips" aria-label="Соцсети">
+      <li><a href="https://t.me/rosh_maths" target="_blank" rel="noopener">Telegram</a></li>
+      <li><a href="https://max.ru/se13560209_biz" target="_blank" rel="noopener">MAX</a></li>
+      <li><a href="https://www.youtube.com/@rosh_maths" target="_blank" rel="noopener">YouTube</a></li>
+      <li><a href="https://www.tiktok.com/@rosh_maths" target="_blank" rel="noopener">TikTok</a></li>
+      <li><a href="https://vk.ru/rosh_maths" target="_blank" rel="noopener">ВКонтакте</a></li>
+      <li><a href="https://www.instagram.com/rosh_maths/" target="_blank" rel="noopener">Instagram*</a></li>
+      <li><a href="https://www.threads.com/@rosh_maths" target="_blank" rel="noopener">Threads*</a></li>
+    </ul>
+
+    <div class="problem">
+      <img src="photo.jpg" width="1024" height="1100" alt="Ровшан Азимов, репетитор по математике">
+      <div class="text">
+        <p class="task"><b>Задача 1.</b> Ученик готовится к экзамену по математике. Найдите кратчайший путь к нужному баллу.</p>
+        <p class="answer">Ответ: диагностика и план под вашу цель.</p>
+      </div>
+    </div>
+  </header>
+
+  <nav class="actions" aria-label="Связаться">
+    <a class="btn btn-main" id="formLink" href="https://t.me/azi_rovshan" target="_blank" rel="noopener">
+      Оставить заявку и пройти мини-тест
+    </a>
+    <a class="btn btn-alt" href="https://t.me/azi_rovshan" target="_blank" rel="noopener">
+      Написать в Telegram <small>по любым вопросам</small>
+    </a>
+  </nav>
+
+  <section aria-labelledby="approach">
+    <h2 id="approach">Как я работаю</h2>
+    <p class="lead">Сначала смотрю, что у ученика уже получается, потом строю план под экзамен и срок.</p>
+    <dl class="facts">
+      <div class="fact"><dt>ЕГЭ</dt><dd>Профильный уровень. Упор на первую часть и задачи 13, 15, 16.</dd></div>
+      <div class="fact"><dt>ОГЭ</dt><dd>Все типы заданий и пробелы по программе.</dd></div>
+      <div class="fact"><dt>Домашка</dt><dd>Много, но по делу. Материал следующего урока присылаю заранее.</dd></div>
+      <div class="fact"><dt>Срок</dt><dd>Можно начинать и за несколько месяцев до экзамена.</dd></div>
+    </dl>
+  </section>
+
+  <section aria-labelledby="flow">
+    <h2 id="flow">С чего начнём</h2>
+    <ol class="steps">
+      <li><div><b>Заявка и мини-тест.</b> <span>Узнаю цель и текущий уровень.</span></div></li>
+      <li><div><b>План.</b> <span>Выбираем темы и порядок.</span></div></li>
+      <li><div><b>Занятия онлайн.</b> <span>Видеосвязь и интерактивная доска.</span></div></li>
+      <li><div><b>Практика.</b> <span>Домашние задания и разбор решений.</span></div></li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="rev" id="reviews">
+    <h2 id="rev">Отзывы</h2>
+    <div class="reviews">
+      <figure class="review">
+        <blockquote>«В итоге получила 64 балла, что хорошо, если вспоминать, что начинала с нуля. Помог даже с подачей апелляции.»</blockquote>
+        <figcaption><b>Муслимат</b>, ЕГЭ, профильный уровень</figcaption>
+      </figure>
+      <figure class="review">
+        <blockquote>«Спохватилась я только за 3 месяца до сдачи, когда уже 4 года не прикасалась к математике. … Получила 74 балла.»</blockquote>
+        <figcaption><b>Яна</b>, ЕГЭ, профильный уровень</figcaption>
+      </figure>
+      <figure class="review">
+        <blockquote>«Ровшан прекрасный преподаватель, объясняющий без воды. … Я не только сдала ЕГЭ на желаемый балл, но и полюбила математику.»</blockquote>
+        <figcaption><b>Дарья</b>, ЕГЭ, профильный уровень</figcaption>
+      </figure>
+      <figure class="review">
+        <blockquote>«Очень понятно и доступно все объяснял, я был уверен в своих знаниях на экзамене и хорошо его сдал.»</blockquote>
+        <figcaption><b>Иван</b>, ОГЭ</figcaption>
+      </figure>
+    </div>
+    <p class="more">Остальные отзывы на <a href="https://profi.ru/profile/AzimovRA2" target="_blank" rel="noopener">Профи.ру</a>.</p>
+  </section>
+
+  <section aria-labelledby="mat" id="materials">
+    <h2 id="mat">Материалы</h2>
+    <p class="sub">Скачайте, решите и пришлите решение мне в Telegram.</p>
+
+    <h3>Планы подготовки</h3>
+    <ul class="links">
+      <li><a data-mat="plan-ege" href="#"><span class="name">ЕГЭ, профильный уровень</span><span class="handle"></span></a></li>
+      <li><a data-mat="plan-base" href="#"><span class="name">ЕГЭ, базовый уровень</span><span class="handle"></span></a></li>
+      <li><a data-mat="plan-oge" href="#"><span class="name">ОГЭ</span><span class="handle"></span></a></li>
+    </ul>
+
+    <h3>Тренировочные варианты</h3>
+    <ul class="links">
+      <li><a data-mat="var-ege" href="#"><span class="name">ЕГЭ, профильный уровень</span><span class="handle"></span></a></li>
+      <li><a data-mat="var-base" href="#"><span class="name">ЕГЭ, базовый уровень</span><span class="handle"></span></a></li>
+      <li><a data-mat="var-oge" href="#"><span class="name">ОГЭ</span><span class="handle"></span></a></li>
+    </ul>
+
+    <a class="btn btn-main send" id="sendSolution" href="https://t.me/azi_rovshan" target="_blank" rel="noopener">
+      Отправить решение в Telegram
+    </a>
+  </section>
+
+  <footer>
+    <p>© Ровшан Азимов</p>
+    <p>* Принадлежит компании Meta, признанной экстремистской организацией и запрещённой в РФ.</p>
+  </footer>
+</main>
+
+<script>
+  // Вставь сюда ссылку на Яндекс Форму. Пока пусто, кнопка ведёт в Telegram.
+  var YANDEX_FORM_URL = "";
+
+  // Ссылки на файлы в Яндекс Диске (публичные ссылки). Пустая ссылка = «скоро».
+  var MATERIALS = {
+    "plan-ege":  "",
+    "plan-base": "",
+    "plan-oge":  "",
+    "var-ege":   "",
+    "var-base":  "",
+    "var-oge":   ""
+  };
+
+  document.querySelectorAll("[data-mat]").forEach(function (a) {
+    var url = MATERIALS[a.getAttribute("data-mat")];
+    var tag = a.querySelector(".handle");
+    if (url) {
+      a.href = url;
+      a.target = "_blank";
+      a.rel = "noopener";
+      tag.textContent = "скачать";
+    } else {
+      a.removeAttribute("href");
+      a.classList.add("soon");
+      tag.textContent = "скоро";
+    }
+  });
+
+  var send = document.getElementById("sendSolution");
+  if (send) {
+    send.href = "https://t.me/azi_rovshan?text=" +
+      encodeURIComponent("Здравствуйте! Решил(а) вариант, отправляю решение.");
+  }
+
+  if (YANDEX_FORM_URL) {
+    var form = document.getElementById("formLink");
+    if (form) form.href = YANDEX_FORM_URL;
+  }
+</script>
+</body>
+</html>
